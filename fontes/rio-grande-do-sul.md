@@ -381,7 +381,7 @@ Exemplo inventado: Bento Jatobá casou em Santiago em 1915. Abra as caixas que t
 
 *Engana:* os processos não estão em ordem de data, e a caixa que abri (D a F, grupo 100994972) tem 1.316 imagens, muitas com cadeado. Não há texto automático: a busca de texto nela volta zero. Testado em 29/12/2026: li a lista das caixas (1896 a 1948) e abri três processos, de noivos com sobrenome em E e em F.
 
-Na mesma lista estão os livros de casamento. No de julho de 1922 a janeiro de 1926 (grupo 004101294, item 1), as últimas imagens são um índice pelo **primeiro** nome do noivo, uma letra por página, com a folha. Li as letras D, E, G e J.
+Na mesma lista estão os livros de casamento. No de julho de 1922 a janeiro de 1926 (grupo 004101294, item 1), as últimas imagens são um índice pelo **primeiro** nome do noivo, uma letra por página, com a folha. Li as letras D, E, G e J. Dica de [brunoomf1](https://github.com/brunoomf1), no [PR 547](https://github.com/jotage0410/genealogia-brasil/pull/547).
 
 ### Porto Alegre: qual livro de batismo abrir, 1844 a 1858
 Serve para não procurar a criança no livro errado, nem concluir que o livro não existe. A Matriz (Madre de Deus) e o Rosário tinham livros separados para crianças livres e para escravizadas, e o título no FamilySearch não avisa.
